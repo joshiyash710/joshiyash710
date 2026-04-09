@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Yash%20Joshi&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20GenAI%20%7C%20Agentic%20Systems&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7DF9FFaa&center=true&vCenter=true&width=700&lines=Final+Year+IT+Student+%40+CHARUSAT+(CGPA+9.25);Building+Agentic+AI+%26+LLM-powered+Systems;ML+Research+%7C+CNN-Transformer+%7C+IEEE+Paper;Full-Stack+MERN+%2B+GenAI+Integration)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=7DF9FFaa&center=true&vCenter=true&width=750&lines=Final+Year+IT+Student+%40+CHARUSAT+(CGPA+9.25);Building+Agentic+AI+%26+LLM-powered+Systems;ML+Research+%7C+CNN-Transformer+%7C+IEEE+Paper;Full-Stack+MERN+%2B+GenAI+%2B+RAG+Pipelines)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashjoshi710)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://joshiyash710.github.io)
@@ -17,112 +17,55 @@
 
 ```python
 yash = {
-    "role"        : "Final Year B.Tech IT @ CHARUSAT (DEPSTAR) — CGPA 9.25",
-    "focus"       : ["Agentic AI", "LLMs", "GenAI Systems", "Deep Learning Research"],
-    "building"    : "Multi-tool ReAct agents, RAG pipelines, CNN-Transformer models",
+    "education"   : "Final Year B.Tech IT @ DEPSTAR, CHARUSAT — CGPA 9.25",
+    "role"        : "Student Placement Coordinator, Batch 2027",
+    "focus"       : ["Agentic AI", "LLMs", "RAG Pipelines", "Deep Learning Research"],
+    "building"    : "Multi-tool ReAct agents · RAG systems · CNN-Transformer models",
     "stack"       : "LangChain · LangGraph · FastAPI · PyTorch · React · Node.js",
-    "researching" : "CNN-Transformer hybrid for Leukemia detection (IEEE submission)",
-    "fun_fact"    : "I build full end-to-end GenAI systems from model to deployment 🚀"
+    "researching" : "CNN-Transformer for Leukemia detection → IEEE paper submission",
+    "open_to"     : "AI/ML Engineer · Agentic AI Engineer roles",
+    "fun_fact"    : "I ship end-to-end GenAI apps — from model training to deployment 🚀"
 }
 ```
 
-- 🔭 Currently building **Agentic AI systems** with LangGraph, LangChain & LangSmith observability  
-- 🧬 Researching **CNN-Transformer hybrid architectures** for leukemia detection — targeting IEEE publication  
-- 🏆 Completed a **48-hour hackathon** build of VidMind AI — a RAG-based YouTube learning companion  
-- 🎓 Serving as **Student Placement Coordinator** for Batch 2027 at CHARUSAT  
-- 💬 Ask me about **LangChain, Agentic AI, Deep Learning, PyTorch, FastAPI, MERN Stack**  
-- 🌐 Open to **AI/ML Engineer** and **Agentic AI Engineer** roles
+- 🤖 Building **Agentic AI systems** with LangGraph, multi-tool ReAct agents & LangSmith observability
+- 🧬 Authoring an **IEEE research paper** on CNN-Transformer hybrid for Leukemia cell classification
+- 🏆 Built **VidMind AI** (RAG-based YouTube learning companion) end-to-end in a **48-hour hackathon**
+- 🎓 Serving as **Student Placement Coordinator** for Batch 2027 at CHARUSAT
+- 💬 Ask me about **LangChain · Agentic AI · Deep Learning · PyTorch · FastAPI · MERN Stack**
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🤖 Agentic AI & GenAI
 
-### 🤖 [AgenticAI-LangGraph](https://github.com/joshiyash710)
-**Multi-tool ReAct Agent with Persistent Memory**
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[AgenticAI-LangGraph](https://github.com/joshiyash710/AgenticAI-LangGraph)** | Multi-tool ReAct agent — DuckDuckGo Search, Calculator, Stock Price & RAG tools. SQLite persistent memory, LangSmith tracing, FastAPI backend | LangGraph · LangChain · FastAPI · SQLite · LangSmith |
+| **[VidMind AI](https://github.com/joshiyash710/VidMind-AI)** ⚡ *48-hr Hackathon* | RAG-based YouTube learning companion with Exam Mode, Confusion Detector & Cross-Video Playlist Intelligence | LangChain · FAISS · GPT-3.5 · React · shadcn/ui |
+| **[GenAI-Using-LangChain](https://github.com/joshiyash710/GenAI-Using-LangChain)** | Hands-on GenAI experiments — chains, agents, memory, tools & prompt engineering with LangChain | Python · LangChain · OpenAI |
+| **[Conversational-Currency-Converter](https://github.com/joshiyash710/Conversational-Currency-Converter)** | LLM-powered conversational interface for natural language currency conversion | Python · LangChain · Jupyter |
+| **n8n Meeting Automation** | End-to-end AI meeting workflow: Google Calendar/Sheets/Docs, Gmail HTML summaries, Jira task creation via approval webhook | n8n · GPT-4o-mini · Google Workspace · Jira |
 
-> LangGraph · LangChain · FastAPI · LangSmith · SQLite
+### 🔬 ML Research & Deep Learning
 
-- 🔧 Tools: DuckDuckGo Search, Calculator, Stock Price, RAG  
-- 🧠 SQLite-backed persistent conversation memory  
-- 📊 Full LangSmith observability & tracing  
-- ⚙️ FastAPI backend with MCP integration roadmap
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **Leukemia CNN–Transformer** 📄 *IEEE Submission* | ResNet-50 + Transformer encoder with feature-level MIM pretraining, Optuna HPO, Grad-CAM + attention fusion. ~85.8% val accuracy on C-NMC dataset | PyTorch · ResNet-50 · Optuna · Grad-CAM |
+| **[Face-Mask-Detector](https://github.com/joshiyash710/Face-Mask-Detector)** | Real-time face mask detection using deep learning and computer vision | Python · TensorFlow · OpenCV |
+| **[Laptop-Price-Predictor](https://github.com/joshiyash710/Laptop-Price-Predictor)** | ML regression pipeline to predict laptop prices from hardware specs | Python · Scikit-learn · Pandas |
+| **[Email-Spam-Classifier](https://github.com/joshiyash710/Email-Spam-Classifier)** | NLP-based spam classifier with TF-IDF feature engineering and ensemble models | Python · NLTK · Scikit-learn |
+| **[Duplicate-Question-Pairs-NLP](https://github.com/joshiyash710/Duplicate-Question-Pairs-NLP)** | Semantic similarity model to detect duplicate questions (Quora-style) | Python · NLP · Jupyter |
 
-</td>
-<td width="50%" valign="top">
+### 🌐 Full-Stack Development
 
-### 🎥 [VidMind AI](https://github.com/joshiyash710)
-**RAG-based YouTube Learning Companion** *(Hackathon — 48hrs)*
-
-> LangChain · FAISS · GPT-3.5-turbo · FastAPI · React · shadcn/ui
-
-- 🎯 Exam Mode, Confusion Detector & Cross-Video Playlist Intelligence  
-- 📚 FAISS vector store + LangChain retrieval pipeline  
-- 📡 LangSmith tracing for full observability  
-- ⚡ Built end-to-end in a 48-hour hackathon
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔬 Leukemia CNN–Transformer
-**Medical AI Research — IEEE Submission**
-
-> PyTorch · ResNet-50 · Transformer · Optuna · Grad-CAM
-
-- 🏥 ResNet-50 backbone + Transformer encoder architecture  
-- 🎯 ~85.8% validation accuracy on C-NMC Leukemia dataset  
-- 🔍 Feature-level Masked Image Modeling (MIM) pretraining  
-- 📈 Optuna HPO + Grad-CAM explainability with attention fusion
-
-</td>
-<td width="50%" valign="top">
-
-### 🗓️ n8n Meeting Automation
-**End-to-End AI Meeting Workflow**
-
-> n8n · OpenAI GPT-4o-mini · Google Workspace · Jira
-
-- 📅 Automated Google Calendar, Sheets, Docs & Drive integration  
-- 📧 HTML Gmail notifications with AI-generated summaries  
-- ✅ Jira task creation via webhook approval flow  
-- 🤖 Fully orchestrated no-code/low-code AI automation pipeline
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💼 [JobHunt Portal](https://github.com/joshiyash710)
-**Full-Stack Job Platform (MERN)**
-
-> React · Node.js · Express · MongoDB · Redux Toolkit · JWT
-
-- 👥 Dual-role system: Students & Recruiters  
-- 🔐 JWT auth + role-based access control  
-- 🔄 Redux Toolkit for state management  
-- 📱 Responsive UI with real-time updates
-
-</td>
-<td width="50%" valign="top">
-
-### 📄 DocLense
-**Flutter OCR Document Scanner**
-
-> Flutter · Dart · Google ML Kit · Hive
-
-- 📸 Real-time OCR with Google ML Kit  
-- 💾 Hive local persistence for offline access  
-- 🎨 Dark glass morphism UI design  
-- 📱 Cross-platform Flutter mobile app
-
-</td>
-</tr>
-</table>
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **JobHunt Portal** | Full-stack job portal with dual roles (Student & Recruiter), JWT auth, Redux Toolkit, REST APIs | React · Node.js · Express · MongoDB · Redux |
+| **Farmer Resource Rental** | Multi-role agricultural equipment rental platform (Admin, Zilla/Village employees) | MERN · Role-based Auth |
+| **Real-time Chat App** | Live messaging platform with Socket.io rooms and user presence indicators | React · Node.js · Socket.io |
+| **DocLense** | Flutter OCR document scanner with Hive local persistence and dark glass morphism UI | Flutter · Dart · Google ML Kit · Hive |
 
 ---
 
@@ -141,10 +84,10 @@ yash = {
 
 ### 🦜 LLM & Agentic AI
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🌐 Full-Stack Development
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -177,12 +120,14 @@ yash = {
 
 ## 🏅 Certifications
 
-- 🧠 **DeepLearning.AI** — Deep Learning Specialization  
-- 🏢 **IBM** — AI / ML Certifications  
-- ☁️ **AWS Academy** — Cloud Developing  
-- 🪟 **Microsoft** — Azure / AI Fundamentals  
-- 📚 **NPTEL** — Computer Science Courses  
-- 🎓 **Edureka** — ML & Web Development
+| Issuer | Certification |
+|--------|--------------|
+| 🧠 **DeepLearning.AI** | Deep Learning Specialization |
+| 🏢 **IBM** | AI / ML Certifications |
+| ☁️ **AWS Academy** | Cloud Developing |
+| 🪟 **Microsoft** | Azure / AI Fundamentals |
+| 📚 **NPTEL** | Computer Science Courses |
+| 🎓 **Edureka** | ML & Web Development |
 
 ---
 
