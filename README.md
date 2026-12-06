@@ -4,7 +4,7 @@
 <img src="./assets/header.svg" width="100%" alt="Yash Joshi — AI/ML Engineer · Agentic AI · Applied Deep Learning"/>
 
 <a href="https://github.com/joshiyash710">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7DF9FF&center=true&vCenter=true&width=760&lines=Building+Agentic+AI+that+reasons%2C+retrieves+%26+acts;LangGraph+%C2%B7+RAG+(CRAG+%2F+Self-RAG)+%C2%B7+MCP+%C2%B7+FastAPI;First-author+researcher+%C2%B7+CNN-Transformer+%40+ICOSAAS+2026;Incoming+AI%2FML+Engineer+%40+TCS+%C2%B7+Open+to+AI+internships" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7DF9FF&center=true&vCenter=true&width=860&lines=Building+Agentic+AI+that+reasons%2C+retrieves+%26+acts;LangGraph+%C2%B7+RAG+(CRAG+%2F+Self-RAG)+%C2%B7+MCP+%C2%B7+FastAPI;First-author+researcher+%C2%B7+CNN-Transformer+%40+ICOSAAS+2026;Incoming+AI%2FML+Engineer+%40+TCS+%C2%B7+Open+to+AI+internships" alt="Typing SVG"/>
 </a>
 
 <p>
@@ -17,7 +17,7 @@
 <p>
   <img src="https://img.shields.io/badge/Status-Open_to_AI%2FML_Internships_(Jan–Jun_2027)-22C55E?style=flat-square&logo=rocket&logoColor=white" alt="Open to internships"/>
   <img src="https://img.shields.io/badge/Based_in-Gujarat%2C_India-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=joshiyash710&icon=6&color=6" alt="Profile views"/></a>
+  <img src="https://komarev.com/ghpvc/?username=joshiyash710&label=Profile%20views&color=7C3AED&style=flat-square" alt="Profile views"/>
 </p>
 
 </div>
@@ -191,12 +191,15 @@ flowchart TD
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joshiyash710&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=7DF9FF&icon_color=A78BFA&text_color=C9D1D9&ring_color=F472B6&custom_title=Model%20Performance" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshiyash710&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DF9FF&text_color=C9D1D9&custom_title=Token%20Distribution" alt="Top languages"/>
+<img width="95%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details and contribution graph"/>
+
+<img width="47%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+<img width="47%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
+
+<img width="47%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+<img width="47%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-committed language"/>
 
 <img src="https://streak-stats.demolab.com?user=joshiyash710&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStrkLabel=7DF9FF&sideLabels=C9D1D9&dates=8B949E&sideNums=FFFFFF&currStrkNum=FFFFFF" alt="GitHub streak"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=joshiyash710&bg_color=0D1117&color=7DF9FF&line=A78BFA&point=F472B6&area=true&area_color=7C3AED&hide_border=true&custom_title=Loss%20goes%20down%2C%20commits%20go%20up" alt="Contribution graph"/>
 
 </div>
 
